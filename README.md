@@ -45,7 +45,7 @@ production trim, 7-bit INL/curvature trim, and a startup-boost path.
 
 ```bash
 pip install cf-ipm
-ipm install CF_BGR --version 0.2.11
+ipm install CF_BGR --version 0.2.12
 ```
 
 Use `hdl/gl/CF_BGR.v` as the customer blackbox, `layout/lef/CF_BGR.lef` for
@@ -295,3 +295,4 @@ a run returns.
 | 0.2.9 | 2026-09-25 | Customer README. Marketplace listing is published. |
 | 0.2.10 | 2026-11-07 | Leaf GDS carries wafflefill so pre-merge density passes. WaffleDrop still keeps chip fill out of the block. |
 | 0.2.11 | 2026-11-11 | Signal LEF ports stay on the outer 6.9 µm; the inner halo is sealed so parent routes cannot cross pin stems. |
+| 0.2.12 | 2026-12-07 | Wrap and leaf GDS drop the met3/met4/met5 wafflefill and the met3 waffleDrop. The macro has no hidden upper metal, so the abstract carries no met3–5 fill. |
